@@ -1,0 +1,13 @@
+{
+  "name": "eyantra-workshop",
+  "displayName": "e-Yantra Workshop",
+  "version": "0.1.0",
+  "category": "research",
+  "description": "e-Yantra workshop station setup for Antigravity on Linux: the Qwen4 35B model from the e-Yantra GenAI server with safe context and compaction limits, the latest Google DeepMind Robotics plugin, and the e-Yantra SO-101 arm model with the printed wrist camera mount.",
+  "keywords": ["e-yantra", "workshop", "qwen", "robotics", "so101", "mujoco"],
+  "suggestedPrompts": [
+    "Set up the e-Yantra Qwen model in Antigravity",
+    "Install or update the robotics plugin",
+    "Add the e-Yantra SO-101 model to this workspace"
+  ]
+}
